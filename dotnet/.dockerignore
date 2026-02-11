@@ -1,0 +1,36 @@
+# Build artifacts
+bin/
+obj/
+out/
+publish/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Test results
+TestResults/
+coverage/
+
+# Dependencies
+packages/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# Development files
+*.Development.json
